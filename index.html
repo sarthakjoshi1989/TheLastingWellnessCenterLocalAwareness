@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Lasting Wellness Center — Local Growth Plan</title>
+<meta name="description" content="Fill the clinic with the right people. A local growth plan for The Lasting Wellness Center." />
+
+<link rel="preload" href="assets/fonts/Archivo-VF.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/GeistMono-VF.woff2" as="font" type="font/woff2" crossorigin />
+
+<style>
+/* ============================ FONTS ============================ */
+@font-face{
+  font-family:"Archivo";
+  src:url("assets/fonts/Archivo-VF.woff2") format("woff2");
+  font-weight:100 900; font-stretch:62% 125%; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:"Geist Mono";
+  src:url("assets/fonts/GeistMono-VF.woff2") format("woff2");
+  font-weight:100 900; font-style:normal; font-display:swap;
+}
+
+/* ============================ TOKENS ============================ */
+:root{
+  --bg:            oklch(1.000 0.000 0);
+  --surface:       oklch(0.978 0.004 258);
+  --surface-sunk:  oklch(0.958 0.006 258);
+
+  --ink:           oklch(0.195 0.012 258);
+  --ink-body:      oklch(0.300 0.011 258);
+  --ink-muted:     oklch(0.445 0.011 258);
+  --ink-faint:     oklch(0.700 0.008 258);
+  --hairline:      oklch(0.900 0.006 258);
+  --hairline-soft: oklch(0.938 0.005 258);
+
+  --teal:          oklch(0.455 0.135 256);
+  --teal-ink:      oklch(0.385 0.130 258);
+  --teal-deep:     oklch(0.262 0.082 264);
+  --teal-deeper:   oklch(0.168 0.052 270);
+  --teal-wash:     oklch(0.964 0.021 256);
+  --teal-line:     oklch(0.872 0.048 256);
+
+  --signal:        oklch(0.575 0.185 25);
+  --signal-wash:   oklch(0.968 0.024 28);
+  --signal-line:   oklch(0.575 0.185 25 / 0.30);
+
+  --on-teal:       oklch(0.985 0.004 256);
+  --on-teal-muted: oklch(0.790 0.032 256);
+  --on-teal-trace: oklch(0.775 0.145 242);
+  --on-teal-rule:  oklch(1 0 0 / 0.13);
+
+  --grad-panel:  linear-gradient(168deg, oklch(1 0 0), oklch(0.971 0.005 258));
+  --grad-head:   linear-gradient(180deg, oklch(0.980 0.006 258), oklch(0.960 0.008 258));
+  --grad-drench: linear-gradient(155deg, oklch(0.290 0.090 258) 0%, var(--teal-deep) 42%, var(--teal-deeper) 100%);
+  --grad-band:   linear-gradient(150deg, oklch(1 0 0 / 0.075), oklch(1 0 0 / 0.015));
+  --grad-teal:   linear-gradient(150deg, oklch(0.420 0.135 254), oklch(0.310 0.100 264));
+  --grad-thread: linear-gradient(180deg,
+                   oklch(0.840 0.150 205) 0%,
+                   oklch(0.760 0.155 242) 38%,
+                   oklch(0.640 0.180 278) 74%,
+                   oklch(0.540 0.170 292) 100%);
+
+  --shadow-panel: 0 1px 2px oklch(0.20 0.012 258 / 0.05), 0 10px 28px -14px oklch(0.20 0.012 258 / 0.14);
+
+  --font-display:"Archivo", system-ui, -apple-system, sans-serif;
+  --font-body:"Archivo", system-ui, -apple-system, sans-serif;
+  --font-data:"Geist Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --space-section: clamp(5.5rem, 11vh, 9rem);
+  --space-block:   clamp(2.5rem, 5vh, 3.75rem);
+  --space-tight:   0.75rem;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --r:12px;
+}
+
+/* ============================ BASE ============================ */
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+/* 18px base. The primary reader is 60+ and may be on a laptop in bright
+   Arizona light. Everything below is scaled off this, proportions intact. */
+body{
+  margin:0; background:var(--bg); color:var(--ink-body);
+  font-family:var(--font-body); font-size:1.125rem; line-height:1.6;
+  font-weight:400; font-stretch:100%;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{ font-family:var(--font-display); color:var(--ink); margin:0; text-wrap:balance; font-weight:600; }
+p{ margin:0; text-wrap:pretty; }
+strong{ font-weight:600; color:var(--ink); }
+
+.wrap{ width:100%; max-width:1180px; margin-inline:auto; padding-inline:clamp(1.25rem, 4vw, 3rem); }
+.prose{ max-width:64ch; }
+.section{ padding-block:var(--space-section); }
+.block + .block{ margin-top:var(--space-block); }
+
+.sec-num{
+  font-family:var(--font-data); font-size:0.8125rem; font-weight:450;
+  letter-spacing:0.06em; color:var(--teal-ink); display:block; margin-bottom:1rem;
+}
+.sec-title{
+  font-size:clamp(2.1rem, 3.6vw, 3.25rem); font-stretch:112%;
+  letter-spacing:-0.03em; line-height:1.05; max-width:19ch;
+}
+.sec-sub{
+  margin-top:1.15rem; font-size:1.25rem; line-height:1.5;
+  color:var(--ink-muted); max-width:58ch;
+}
+.subhead{
+  font-size:1.4375rem; font-weight:600; font-stretch:100%;
+  letter-spacing:-0.012em; line-height:1.25; color:var(--ink); margin-bottom:var(--space-tight);
+}
+.lead{ font-size:1.1875rem; line-height:1.55; color:var(--ink-body); }
+.label{
+  font-family:var(--font-data); font-size:0.8125rem; font-weight:450;
+  letter-spacing:0.06em; line-height:1.45; color:var(--ink-muted);
+}
+
+/* ============================ COVER ============================ */
+.cover{ min-height:100svh; display:grid; grid-template-rows:auto 1fr auto; position:relative; overflow:hidden; }
+.cover::after{
+  content:""; position:absolute; inset:auto 0 0 0; height:44%;
+  background:radial-gradient(120% 100% at 15% 100%, oklch(0.455 0.135 256 / 0.08), transparent 62%);
+  pointer-events:none;
+}
+.cover-top{ padding-top:clamp(1.75rem,4vh,2.75rem); }
+.cover-meta{ font-family:var(--font-data); font-size:0.8125rem; letter-spacing:0.06em; color:var(--ink-muted); }
+.cover-mid{ display:flex; flex-direction:column; justify-content:center; }
+.cover-statement{
+  font-size:clamp(2.6rem, 5.6vw, 5rem); font-stretch:112%; font-weight:600;
+  letter-spacing:-0.035em; line-height:1.0; max-width:18ch; color:var(--ink);
+}
+.cover-sub{ margin-top:1.5rem; font-size:clamp(1.125rem,1.5vw,1.375rem); line-height:1.5; color:var(--ink-muted); max-width:50ch; }
+.cover-bot{ padding-bottom:clamp(2rem,6vh,4rem); position:relative; z-index:1; }
+.cover-rule{ height:1px; background:var(--hairline); margin-bottom:1rem; }
+.cover-tags{ display:flex; gap:1.75rem; flex-wrap:wrap; }
+.cover-tags span{ font-family:var(--font-data); font-size:0.8125rem; letter-spacing:0.04em; color:var(--ink-muted); }
+.cover-tags b{ color:var(--teal-ink); font-weight:500; }
+.trace{ position:absolute; left:0; right:0; bottom:clamp(7rem,20vh,12rem); width:100%; height:110px; pointer-events:none; }
+.trace path{ fill:none; stroke:url(#traceGrad); stroke-width:1.5; stroke-linecap:round; }
+.js .trace path{ stroke-dasharray:2400; stroke-dashoffset:2400; animation:draw 1500ms var(--ease) 300ms forwards; }
+@keyframes draw{ to{ stroke-dashoffset:0; } }
+
+/* ============================ TABLES ============================ */
+.tbl{ border:1px solid var(--hairline); border-radius:var(--r); background:var(--bg); box-shadow:var(--shadow-panel); overflow:hidden; }
+.tbl-head{
+  padding:0.85rem 1.25rem; background:var(--grad-head); border-bottom:1px solid var(--hairline);
+  display:flex; justify-content:space-between; gap:1rem; align-items:baseline; flex-wrap:wrap;
+}
+.tbl-head h4{ font-size:1rem; font-weight:600; letter-spacing:-0.005em; }
+.tbl-scroll{ overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table{ width:100%; border-collapse:collapse; min-width:580px; }
+thead th{
+  font-family:var(--font-data); font-size:0.75rem; font-weight:450;
+  letter-spacing:0.06em; color:var(--ink-muted); text-align:left;
+  padding:0.75rem 1rem; border-bottom:1px solid var(--hairline);
+  background:var(--surface); white-space:nowrap;
+}
+tbody td{
+  height:3rem; padding:0.55rem 1rem; border-bottom:1px solid var(--hairline-soft);
+  color:var(--ink-body); font-size:1rem; vertical-align:middle;
+}
+tbody tr:last-child td{ border-bottom:none; }
+tbody tr{ transition:background 120ms var(--ease); }
+tbody tr:hover{ background:var(--surface); }
+.t-key{ font-weight:500; color:var(--ink); font-family:var(--font-data); font-size:0.9375rem; white-space:nowrap; }
+.t-num, th.t-num{
+  text-align:right; font-family:var(--font-data); font-size:0.9375rem; font-weight:500;
+  letter-spacing:-0.01em; font-variant-numeric:tabular-nums; color:var(--ink); white-space:nowrap;
+}
+tr.row-hi{ background:var(--teal-wash); }
+tr.row-hi:hover{ background:var(--teal-wash); }
+tr.row-hi .t-key, tr.row-hi .t-num{ color:var(--teal-ink); }
+tr.row-hi td{ border-bottom-color:var(--teal-line); }
+tr.row-signal{ background:var(--signal-wash); }
+tr.row-signal:hover{ background:var(--signal-wash); }
+tr.row-signal td{ border-bottom-color:var(--signal-line); }
+.mark{ font-family:var(--font-data); color:var(--signal); font-size:0.75rem; margin-right:0.4rem; }
+.t-reviews{
+  text-align:right; font-family:var(--font-data); font-size:1.1875rem; font-weight:500;
+  font-variant-numeric:tabular-nums; letter-spacing:-0.01em; color:var(--ink); white-space:nowrap;
+}
+
+.panel{ border:1px solid var(--hairline); border-radius:var(--r); background:var(--grad-panel); box-shadow:var(--shadow-panel); overflow:hidden; }
+.panel-head{ padding:0.85rem 1.25rem; background:var(--grad-head); border-bottom:1px solid var(--hairline); }
+.panel-head h4{ font-size:1rem; font-weight:600; }
+.facts{ margin:0; padding:0 1.25rem; }
+.facts div{
+  display:grid; grid-template-columns:minmax(200px, 0.85fr) 2fr; gap:1.5rem;
+  padding:1.05rem 0; border-bottom:1px solid var(--hairline-soft); align-items:baseline;
+}
+.facts div:last-child{ border-bottom:none; }
+.facts dt{ font-family:var(--font-data); font-size:0.8125rem; letter-spacing:0.04em; color:var(--ink-muted); margin:0; }
+.facts dd{ margin:0; color:var(--ink-body); font-size:1rem; line-height:1.5; }
+.facts dd b, .num{ font-family:var(--font-data); font-weight:500; color:var(--ink); font-variant-numeric:tabular-nums; }
+
+/* ============================ TAM ============================ */
+.tam{ display:grid; gap:0.5rem; }
+.tam-row{
+  display:grid; grid-template-columns:1fr auto; gap:1.5rem; align-items:center;
+  border:1px solid var(--hairline); border-radius:10px;
+  background:var(--grad-panel); padding:1.05rem 1.25rem; position:relative; overflow:hidden;
+}
+.tam-row::before{
+  content:""; position:absolute; inset:0 auto 0 0; width:var(--w,100%);
+  background:linear-gradient(90deg, oklch(0.455 0.135 256 / 0.11), oklch(0.455 0.135 256 / 0.02));
+  pointer-events:none;
+}
+.tam-row > *{ position:relative; }
+.tam-label{ font-size:1rem; color:var(--ink-body); }
+.tam-label b{ color:var(--ink); font-weight:600; }
+.tam-val{ font-family:var(--font-data); font-size:1.1875rem; font-weight:500; color:var(--teal-ink); font-variant-numeric:tabular-nums; }
+
+/* ============================ DRENCH ============================ */
+.drench{ background:var(--grad-drench); color:var(--on-teal-muted); padding-block:var(--space-section); position:relative; isolation:isolate; overflow:hidden; }
+.drench::before{
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(90% 70% at 85% 0%, oklch(0.775 0.145 242 / 0.11), transparent 60%);
+  pointer-events:none;
+}
+.drench > *{ position:relative; }
+.drench h2,.drench h3,.drench h4{ color:var(--on-teal); }
+.drench .sec-num{ color:var(--on-teal-trace); }
+.drench .sec-sub{ color:var(--on-teal-muted); }
+.drench .label{ color:var(--on-teal-muted); }
+
+.insight{ padding-block:2rem; border-bottom:1px solid var(--on-teal-rule); }
+.insight:first-child{ border-top:1px solid var(--on-teal-rule); }
+.insight-stmt{
+  font-size:clamp(1.6rem, 2.5vw, 2.3rem); font-stretch:108%; font-weight:500;
+  letter-spacing:-0.022em; line-height:1.14; color:var(--on-teal); max-width:28ch;
+}
+.insight-stmt b{ color:var(--on-teal-trace); font-weight:600; font-variant-numeric:tabular-nums; }
+.insight-sub{ margin-top:0.75rem; font-size:1rem; line-height:1.5; color:var(--on-teal-muted); max-width:56ch; }
+.insight{ transition:transform 500ms var(--ease); }
+.insight:nth-child(1){ transition-delay:0ms; }
+.insight:nth-child(2){ transition-delay:70ms; }
+.insight:nth-child(3){ transition-delay:140ms; }
+.insight:nth-child(4){ transition-delay:210ms; }
+.insight:nth-child(5){ transition-delay:280ms; }
+.pre .insight{ transform:translateY(10px); }
+
+/* ============================ CALLOUTS ============================ */
+.callout{ background:var(--signal-wash); border:1px solid var(--signal-line); border-radius:10px; padding:1.15rem 1.35rem; display:flex; gap:0.8rem; align-items:flex-start; }
+.callout .mark{ margin:0; line-height:1.6; flex-shrink:0; }
+.callout p{ color:var(--ink-body); font-size:1rem; }
+.honest{ border:1px solid var(--teal-line); border-radius:10px; padding:1.15rem 1.35rem; background:linear-gradient(168deg, oklch(0.985 0.012 256), oklch(0.972 0.016 256)); }
+.honest-label{ font-family:var(--font-data); font-size:0.75rem; letter-spacing:0.06em; color:var(--teal-ink); margin-bottom:0.45rem; display:block; }
+.honest p{ color:var(--ink-body); font-size:1rem; }
+.drench .honest{ border-color:oklch(1 0 0 / 0.22); background:var(--grad-band); }
+.drench .honest-label{ color:var(--on-teal-trace); }
+.drench .honest p{ color:var(--on-teal-muted); }
+
+/* ============================ SEGMENTS ============================ */
+.segments{ display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:1.25rem; }
+.seg{ background:var(--grad-panel); border:1px solid var(--hairline); border-radius:var(--r); padding:1.75rem; box-shadow:var(--shadow-panel); display:flex; flex-direction:column; }
+.seg-rank{ font-family:var(--font-data); font-size:0.8125rem; color:var(--teal); display:block; margin-bottom:0.6rem; letter-spacing:0.06em; }
+.seg h3{ font-size:1.4375rem; font-stretch:100%; letter-spacing:-0.015em; line-height:1.2; margin-bottom:0.2rem; }
+.seg-who{ font-family:var(--font-data); font-size:0.8125rem; color:var(--ink-muted); margin-bottom:1.25rem; display:block; }
+.pulse{ margin:0; }
+.pulse > div{ padding:0.8rem 0; border-top:1px solid var(--hairline-soft); }
+.pulse dt{ font-family:var(--font-data); font-size:0.75rem; letter-spacing:0.06em; color:var(--ink-muted); margin-bottom:0.25rem; }
+.pulse dd{ margin:0; font-size:0.9688rem; line-height:1.5; color:var(--ink-body); }
+.pulse dd b{ color:var(--ink); font-weight:600; font-family:var(--font-data); font-variant-numeric:tabular-nums; }
+.seg-story{ background:var(--teal-wash); border:1px solid var(--teal-line); border-radius:8px; padding:0.7rem 0.9rem; margin-top:1.1rem; font-weight:500; font-size:1.0313rem; line-height:1.45; color:var(--teal-ink); }
+.seg-where{ margin-top:0.85rem; font-family:var(--font-data); font-size:0.8125rem; line-height:1.5; color:var(--ink-muted); }
+.seg-where b{ color:var(--teal-ink); font-weight:500; }
+
+/* the pool list, with chosen ones marked */
+.pool{ margin:0; padding:0 1.25rem; }
+.pool > div{ padding:1.1rem 0; border-bottom:1px solid var(--hairline-soft); display:grid; grid-template-columns:auto 1fr; gap:0 0.9rem; align-items:start; }
+.pool > div:last-child{ border-bottom:none; }
+.pool .tick{
+  font-family:var(--font-data); font-size:0.6875rem; font-weight:500; grid-row:1 / span 2;
+  border-radius:5px; padding:0.2rem 0.4rem; margin-top:0.15rem; white-space:nowrap;
+  background:var(--surface); border:1px solid var(--hairline); color:var(--ink-muted);
+}
+.pool > div.chosen .tick{ background:var(--grad-teal); border-color:transparent; color:var(--bg); }
+.pool dt{ font-family:var(--font-display); font-weight:600; font-size:1.0625rem; color:var(--ink); margin-bottom:0.15rem; }
+.pool > div.chosen dt{ color:var(--teal-ink); }
+.pool dd{ margin:0; color:var(--ink-body); font-size:1rem; line-height:1.55; max-width:72ch; }
+
+/* ============================ PHASES (the plan) ============================ */
+.phases{ display:grid; grid-template-columns:repeat(4, 1fr); gap:0; align-items:stretch; }
+.phase{
+  position:relative; border:1px solid oklch(1 0 0 / 0.18); border-radius:var(--r);
+  background:var(--grad-band); padding:1.5rem 1.35rem 1.35rem; overflow:hidden;
+  display:flex; flex-direction:column; gap:0.6rem;
+}
+.phase::after{
+  content:attr(data-n); position:absolute; right:-0.5rem; bottom:-2.2rem;
+  font-family:var(--font-display); font-size:7rem; font-weight:700; font-stretch:112%;
+  color:oklch(1 0 0 / 0.05); line-height:1; pointer-events:none;
+}
+.phase-n{
+  width:30px; height:30px; border-radius:50%; display:grid; place-items:center;
+  background:var(--on-teal-trace); color:var(--teal-deeper);
+  font-family:var(--font-data); font-size:0.8125rem; font-weight:600; flex:none;
+  box-shadow:0 0 18px oklch(0.775 0.145 242 / 0.5);
+}
+.phase h3{ font-size:1.25rem; font-stretch:108%; letter-spacing:-0.018em; line-height:1.15; color:var(--on-teal); }
+.phase-why{ font-size:0.9375rem; line-height:1.5; color:var(--on-teal-muted); flex:1; }
+.phase-why b{ color:var(--on-teal); font-weight:600; }
+.phase-wk{
+  font-family:var(--font-data); font-size:0.75rem; letter-spacing:0.04em; color:var(--on-teal-trace);
+  border-top:1px solid oklch(1 0 0 / 0.12); padding-top:0.7rem; margin-top:0.2rem;
+}
+.phase-join{ display:grid; place-items:center; padding-inline:0.5rem; }
+.phase-join svg{ width:24px; height:24px; overflow:visible; }
+.phase-join path{ stroke:var(--on-teal-trace); stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; opacity:0.28; transition:opacity 500ms var(--ease), filter 500ms var(--ease); }
+.phase-join.lit path{ opacity:1; filter:drop-shadow(0 0 6px oklch(0.775 0.145 242 / 0.9)); }
+.plan-close{ margin-top:1.75rem; font-size:1.125rem; font-weight:500; color:var(--on-teal); max-width:56ch; }
+
+/* ============================ LAUNCH ============================ */
+.launch-arc{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; }
+.arc{
+  border:1px solid var(--hairline); border-radius:var(--r); background:var(--grad-panel);
+  box-shadow:var(--shadow-panel); padding:1.6rem 1.4rem; display:flex; flex-direction:column; gap:0.85rem;
+  position:relative; overflow:hidden;
+}
+.arc::before{
+  content:""; position:absolute; inset:0 0 auto 0; height:3px;
+  background:var(--grad-thread); opacity:0.25;
+}
+.arc.peak::before{ opacity:1; }
+.arc-when{
+  font-family:var(--font-data); font-size:0.75rem; letter-spacing:0.06em; color:var(--ink-muted);
+}
+.arc h4{ font-size:1.25rem; font-stretch:106%; letter-spacing:-0.018em; line-height:1.2; }
+.arc-claim{ font-size:1rem; line-height:1.5; color:var(--ink-body); }
+.arc-claim b{ color:var(--teal-ink); font-weight:600; }
+.arc ul{ margin:0; padding:0; list-style:none; display:grid; gap:0.55rem; border-top:1px solid var(--hairline-soft); padding-top:0.85rem; }
+.arc li{ font-size:0.9375rem; line-height:1.45; color:var(--ink-body); padding-left:1.05rem; position:relative; }
+.arc li::before{ content:""; position:absolute; left:0; top:0.55em; width:5px; height:5px; border-radius:50%; background:var(--teal); }
+
+.rules{ display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:0.75rem; }
+.rule{
+  border:1px solid var(--hairline); border-radius:10px; background:var(--bg);
+  padding:1.15rem 1.25rem; display:grid; grid-template-columns:auto 1fr; gap:0 0.85rem; align-items:start;
+}
+.rule-n{
+  font-family:var(--font-data); font-size:0.6875rem; font-weight:600; grid-row:1 / span 2;
+  color:var(--bg); background:var(--grad-teal); border-radius:5px; padding:0.2rem 0.4rem; margin-top:0.1rem;
+}
+.rule dt{ font-family:var(--font-display); font-weight:600; font-size:1.0313rem; color:var(--ink); margin-bottom:0.2rem; line-height:1.3; }
+.rule dd{ margin:0; font-size:0.9375rem; line-height:1.5; color:var(--ink-body); }
+
+/* ============================ FUNNEL ============================ */
+.funnel{ display:grid; gap:0; max-width:780px; }
+.fstage{
+  border:1px solid var(--hairline); border-radius:var(--r); background:var(--grad-panel); box-shadow:var(--shadow-panel);
+  padding:1.15rem 1.35rem; display:grid; grid-template-columns:auto 1fr auto; gap:1.25rem; align-items:center;
+}
+.fstage.s2{ width:92%; justify-self:center; }
+.fstage.s3{ width:84%; justify-self:center; }
+.fstage-n{ font-family:var(--font-data); font-size:0.75rem; font-weight:500; color:var(--bg); background:var(--grad-teal); border-radius:6px; padding:0.25rem 0.45rem; letter-spacing:0.04em; }
+.fstage-name{ font-family:var(--font-display); font-size:1.125rem; font-stretch:108%; font-weight:600; letter-spacing:-0.015em; color:var(--ink); display:block; }
+.fstage-mind{ font-size:0.9375rem; color:var(--ink-muted); line-height:1.4; }
+.fstage-aud{ font-family:var(--font-data); font-size:0.75rem; color:var(--teal-ink); background:var(--teal-wash); border:1px solid var(--teal-line); border-radius:999px; padding:0.25rem 0.6rem; white-space:nowrap; letter-spacing:0.04em; }
+.fjoin{ display:grid; justify-items:center; gap:0; padding-block:0.35rem; }
+.fjoin i{ width:2px; height:16px; display:block; border-radius:2px; background:linear-gradient(180deg, oklch(0.455 0.135 256 / 0.15), oklch(0.455 0.135 256 / 0.85)); }
+.fjoin i:last-child{ background:linear-gradient(180deg, oklch(0.455 0.135 256 / 0.85), oklch(0.455 0.135 256 / 0.15)); }
+.fjoin span{ font-family:var(--font-data); font-size:0.75rem; color:var(--teal-ink); background:var(--teal-wash); border:1px solid var(--teal-line); border-radius:999px; padding:0.2rem 0.7rem; letter-spacing:0.03em; }
+.fterm{ background:var(--grad-teal); color:var(--on-teal); border-radius:var(--r); width:70%; justify-self:center; padding:0.9rem; text-align:center; font-family:var(--font-display); font-size:1.0625rem; font-stretch:108%; font-weight:600; letter-spacing:0.04em; box-shadow:var(--shadow-panel); }
+
+/* ============================ IG AD MOCKUPS ============================ */
+.ads{ display:grid; grid-template-columns:repeat(auto-fit, minmax(216px, 1fr)); gap:1rem; }
+.ig{
+  margin:0; border:1px solid var(--hairline); border-radius:14px; overflow:hidden;
+  background:var(--bg); box-shadow:var(--shadow-panel); display:flex; flex-direction:column;
+}
+.ig-top{ display:flex; align-items:center; gap:0.5rem; padding:0.6rem 0.7rem; border-bottom:1px solid var(--hairline-soft); }
+.ig-av{ width:22px; height:22px; border-radius:50%; background:var(--grad-teal); flex:none; }
+.ig-handle{ font-family:var(--font-data); font-size:0.75rem; color:var(--ink); font-weight:500; }
+.ig-spon{ font-family:var(--font-data); font-size:0.625rem; color:var(--ink-muted); margin-left:auto; letter-spacing:0.04em; }
+.ig-media{
+  aspect-ratio:4/5; background:var(--grad-drench); padding:1.1rem; display:flex; align-items:flex-end;
+  position:relative; overflow:hidden;
+}
+.ig-media::before{
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(80% 60% at 80% 10%, oklch(0.775 0.145 242 / 0.16), transparent 62%);
+}
+.ig-media p{
+  position:relative; font-family:var(--font-display); font-stretch:106%; font-weight:600;
+  font-size:1.0625rem; line-height:1.22; letter-spacing:-0.018em; color:var(--on-teal);
+}
+.ig-acts{ display:flex; gap:0.6rem; padding:0.55rem 0.7rem 0.2rem; color:var(--ink-muted); }
+.ig-acts svg{ width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.6; }
+.ig-acts .sp{ margin-left:auto; }
+.ig figcaption{ padding:0.15rem 0.7rem 0.75rem; font-family:var(--font-data); font-size:0.6875rem; color:var(--ink-muted); line-height:1.4; }
+.ig figcaption b{ color:var(--teal-ink); font-weight:500; }
+
+.retarget{
+  display:flex; align-items:center; gap:0.75rem; margin-block:1.35rem;
+  font-family:var(--font-data); font-size:0.8125rem; color:var(--teal-ink);
+}
+.retarget::before, .retarget::after{ content:""; height:1px; flex:1; background:linear-gradient(90deg, transparent, var(--teal-line), transparent); }
+.retarget span{ background:var(--teal-wash); border:1px solid var(--teal-line); border-radius:999px; padding:0.3rem 0.85rem; white-space:nowrap; }
+
+/* ============================ STEPS ============================ */
+.steps-track{ position:relative; padding-left:56px; }
+.track-rail{ position:absolute; left:14px; top:8px; bottom:0; width:3px; background:var(--hairline); border-radius:3px; overflow:hidden; }
+.track-rail i{
+  position:absolute; inset:0; display:block; transform-origin:top; border-radius:3px;
+  background:var(--grad-thread); box-shadow:0 0 14px oklch(0.760 0.155 242 / 0.45);
+}
+@supports (animation-timeline: view()){
+  .track-rail i{ animation:railGrow linear both; animation-timeline:view(); animation-range:entry 90% cover 92%; }
+  @keyframes railGrow{ from{ transform:scaleY(0); } to{ transform:scaleY(1); } }
+}
+.step{ padding-block:var(--space-block); border-top:1px solid var(--hairline); position:relative; }
+.step:first-child{ border-top:none; }
+/* node centre = 14 + 3/2 = 15.5 → left = -56 + (56-28/2... ) resolved: -55 puts
+   the 29px node centre at 1 + 14.5 = 15.5, exactly on the rail. */
+.step-node{
+  position:absolute; left:-55px; top:calc(var(--space-block) - 3px);
+  width:29px; height:29px; border-radius:50%;
+  background:var(--bg); border:2px solid var(--ink-faint);
+  display:grid; place-items:center; z-index:2;
+  box-shadow:0 0 0 5px var(--bg);
+  transition:border-color 450ms var(--ease), box-shadow 450ms var(--ease);
+}
+.step:first-child .step-node{ top:-3px; }
+.step-node b{
+  font-family:var(--font-data); font-size:0.6875rem; font-weight:600;
+  color:var(--ink-muted); font-variant-numeric:tabular-nums; line-height:1;
+  transition:color 450ms var(--ease);
+}
+.step.lit .step-node{ border-color:var(--teal); box-shadow:0 0 0 5px var(--bg), 0 0 20px oklch(0.455 0.135 256 / 0.4); }
+.step.lit .step-node b{ color:var(--teal-ink); }
+/* the arrow between steps: ghosted until the step it points into is reached */
+.step-arrow{ position:absolute; left:-55px; top:calc(var(--space-block) - 34px); width:29px; display:grid; place-items:center; pointer-events:none; }
+.step-arrow svg{ width:13px; height:13px; overflow:visible; }
+.step-arrow path{ stroke:var(--ink-faint); stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; transition:stroke 450ms var(--ease), filter 450ms var(--ease); }
+.step.lit .step-arrow path{ stroke:var(--teal); filter:drop-shadow(0 0 5px oklch(0.455 0.135 256 / 0.75)); }
+.step-head{ display:flex; align-items:baseline; gap:0.9rem; flex-wrap:wrap; margin-bottom:var(--space-tight); }
+.step-n{ font-family:var(--font-data); font-size:0.75rem; font-weight:500; color:var(--bg); background:var(--grad-teal); border-radius:5px; padding:0.2rem 0.45rem; }
+.step h3{ font-size:1.75rem; font-stretch:106%; letter-spacing:-0.022em; line-height:1.2; }
+.step-job{ font-family:var(--font-data); font-size:0.8125rem; color:var(--ink-muted); }
+.step-when{ font-family:var(--font-data); font-size:0.75rem; color:var(--teal-ink); margin-left:auto; white-space:nowrap; }
+.step > * + *{ margin-top:1.15rem; }
+
+.kw{ display:grid; gap:0.75rem; }
+.kw > div{ display:grid; grid-template-columns:minmax(112px,auto) 1fr; gap:1.15rem; align-items:baseline; }
+.kw dt{ font-family:var(--font-data); font-size:0.8125rem; color:var(--teal-ink); }
+.kw dd{ margin:0; font-family:var(--font-data); font-size:0.875rem; color:var(--ink-body); line-height:1.6; }
+
+.metrics{ display:flex; flex-wrap:wrap; gap:0.5rem; }
+.metric{ font-family:var(--font-data); font-size:0.875rem; color:var(--ink); background:var(--grad-panel); border:1px solid var(--hairline); border-radius:999px; padding:0.4rem 0.9rem; }
+.metric.key{ background:var(--teal-wash); border-color:var(--teal-line); color:var(--teal-ink); font-weight:500; }
+
+.close-stmt{ font-size:clamp(1.7rem, 2.9vw, 2.6rem); font-stretch:108%; font-weight:500; letter-spacing:-0.025em; line-height:1.18; color:var(--on-teal); max-width:25ch; }
+.close-stmt + .close-stmt{ margin-top:1.25rem; color:var(--on-teal-trace); }
+
+/* ============================ RESPONSIVE ============================ */
+@media (max-width:1000px){
+  .phases{ grid-template-columns:1fr; gap:0; }
+  .phase-join{ padding-block:0.5rem; padding-inline:0; }
+  .phase-join svg{ transform:rotate(90deg); }
+  .phase::after{ font-size:5rem; }
+  .launch-arc{ grid-template-columns:1fr; }
+}
+@media (max-width:900px){
+  .fstage{ width:100% !important; grid-template-columns:auto 1fr; gap:0.75rem; }
+  .fstage-aud{ grid-column:2; justify-self:start; }
+  .fterm{ width:100%; }
+  .facts div,.kw > div{ grid-template-columns:1fr; gap:0.35rem; }
+  .step-when{ margin-left:0; }
+  .steps-track{ padding-left:44px; }
+  .track-rail{ left:11px; }
+  .step-node{ left:-44px; width:26px; height:26px; }
+  .step-arrow{ left:-44px; width:26px; }
+}
+@media (max-width:640px){
+  body{ font-size:1.0625rem; }
+  .seg{ padding:1.35rem; }
+  .drench,.section{ padding-block:clamp(3.5rem,9vh,5rem); }
+  .cover-tags{ gap:1rem; }
+  .ads{ grid-template-columns:1fr 1fr; gap:0.75rem; }
+  .ig-media{ padding:0.8rem; }
+  .ig-media p{ font-size:0.9375rem; }
+}
+
+/* ============================ MOTION ============================ */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
+  .js .trace path{ stroke-dashoffset:0; animation:none; }
+  .pre .insight{ transform:none; }
+  .track-rail i{ animation:none; transform:none; }
+}
+
+/* ============================ PRINT ============================ */
+@media print{
+  @page{ margin:14mm; }
+  body{ font-size:10.5pt; }
+  .cover{ min-height:auto; page-break-after:always; }
+  .trace,.cover::after{ display:none; }
+  .drench{ background:var(--bg) !important; color:var(--ink-body) !important; border-top:1px solid var(--teal-line); border-bottom:1px solid var(--teal-line); padding-block:1.5rem; }
+  .drench::before{ display:none; }
+  .drench h2,.drench h3,.insight-stmt,.close-stmt,.phase h3,.plan-close{ color:var(--ink) !important; }
+  .drench .sec-num,.insight-stmt b,.close-stmt + .close-stmt{ color:var(--teal-ink) !important; }
+  .drench .label,.insight-sub,.phase-why,.phase-wk,.drench .honest p{ color:var(--ink-muted) !important; }
+  .phase{ background:none !important; border-color:var(--hairline) !important; }
+  .phase::after{ color:var(--hairline-soft) !important; }
+  .phase-n,.fterm,.fstage-n,.step-n{ background:var(--teal-wash) !important; color:var(--teal-ink) !important; box-shadow:none !important; }
+  .phase-join path{ stroke:var(--teal) !important; opacity:1 !important; filter:none !important; }
+  .track-rail{ background:var(--teal-line) !important; }
+  .track-rail i{ background:var(--teal) !important; transform:none !important; }
+  .step-node{ border-color:var(--teal) !important; box-shadow:none !important; }
+  .step-node b,.step-arrow path{ color:var(--teal-ink) !important; stroke:var(--teal) !important; filter:none !important; }
+  .ig-media{ background:var(--surface-sunk) !important; }
+  .ig-media p{ color:var(--ink) !important; }
+  .panel,.tbl,.seg,.fstage,.ig{ box-shadow:none !important; background:none !important; }
+  tr,.seg,.insight,.step,.phase,.ig{ break-inside:avoid; }
+  .section{ padding-block:1.25rem; }
+  .tbl-scroll{ overflow:visible; }
+  tr.row-hi,tr.row-signal,.seg-story,.metric.key,.callout,.honest,.pool .tick{ print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.className='js';</script>
+
+<!-- ==================== COVER ==================== -->
+<header class="cover">
+  <div class="wrap cover-top"><div class="cover-meta">The Lasting Wellness Center · Local Awareness &amp; Patient Growth Plan</div></div>
+  <div class="wrap cover-mid">
+    <h1 class="cover-statement">Make Scottsdale aware. Get them on the equipment.</h1>
+    <p class="cover-sub">You own equipment nobody else here has, and the people who would pay for it live 25 minutes away — they just don't know yet. Twelve months from now: half your patients come from those eight ZIP codes, and they come back every week.</p>
+  </div>
+  <div class="wrap cover-bot">
+    <div class="cover-rule"></div>
+    <div class="cover-tags">
+      <span><b>8</b> ZIP codes</span>
+      <span><b>3</b> buyers</span>
+      <span><b>3</b> front doors</span>
+      <span><b>10</b> steps</span>
+    </div>
+  </div>
+  <svg class="trace" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="traceGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="oklch(0.872 0.048 256)" stop-opacity="0" />
+        <stop offset="24%" stop-color="oklch(0.872 0.048 256)" />
+        <stop offset="66%" stop-color="oklch(0.455 0.135 256)" />
+        <stop offset="100%" stop-color="oklch(0.455 0.135 256)" />
+      </linearGradient>
+    </defs>
+    <path d="M 0 72 L 640 72 C 706 72 716 24 786 24 C 842 24 854 48 906 48 L 1200 48" />
+  </svg>
+</header>
+
+<!-- ==================== 01 · MARKET ==================== -->
+<section class="section" aria-labelledby="market-t">
+  <div class="wrap">
+    <span class="sec-num">01 — Where the buyers already are</span>
+    <h2 class="sec-title" id="market-t">Your buyers already live within 25 minutes.</h2>
+    <p class="sec-sub">Eight ZIP codes hold nearly all of them. Nothing should be spent outside those eight.</p>
+
+    <div class="block panel" style="max-width:74ch;">
+      <div class="panel-head"><h4>Why these eight</h4></div>
+      <dl class="facts">
+        <div><dt>Distance</dt><dd>Inside a 25-minute drive. Past that, a weekly visit stops happening.</dd></div>
+        <div><dt>Income</dt><dd>High enough that a few thousand a year on the body is a normal purchase, not a family decision.</dd></div>
+        <div><dt>Age</dt><dd>Dense in the 35–65 band, which is where all three buyers sit.</dd></div>
+      </dl>
+    </div>
+
+    <div class="block tbl">
+      <div class="tbl-head"><h4>The eight</h4><span class="label">Ranked by median household income</span></div>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th scope="col">ZIP</th><th scope="col">Area</th><th scope="col" class="t-num">Median income</th><th scope="col" class="t-num">Median home</th></tr></thead>
+          <tbody>
+            <tr class="row-hi"><td class="t-key">85253</td><td>Paradise Valley</td><td class="t-num">$184,979</td><td class="t-num">$2,000,001+</td></tr>
+            <tr><td class="t-key">85262</td><td>Desert Mountain · Troon</td><td class="t-num">$177,790</td><td class="t-num">$1,287,300</td></tr>
+            <tr><td class="t-key">85018</td><td>Arcadia · Biltmore</td><td class="t-num">$168,862</td><td class="t-num">$1,060,500</td></tr>
+            <tr><td class="t-key">85266</td><td>Carefree · Cave Creek</td><td class="t-num">$151,923</td><td class="t-num">$1,128,500</td></tr>
+            <tr><td class="t-key">85255</td><td>North Scottsdale · DC Ranch</td><td class="t-num">$131,937</td><td class="t-num">$888,400</td></tr>
+            <tr class="row-hi"><td class="t-key">85258</td><td><strong>Your ZIP.</strong> McCormick · Gainey</td><td class="t-num">$114,924</td><td class="t-num">$720,500</td></tr>
+            <tr><td class="t-key">85260 · 85254</td><td>Airpark-adjacent</td><td class="t-num">—</td><td class="t-num">~$700–785K</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">Narrowing that down to who is worth reaching</h3>
+      <p class="prose" style="margin-bottom:1.25rem;color:var(--ink-muted);font-size:1rem;">Start with the whole city, then apply the filters. This is reach, not a patient forecast.</p>
+      <div class="tam">
+        <div class="tam-row" style="--w:100%;"><span class="tam-label"><b>Total population of Scottsdale</b>, every age and income</span><span class="tam-val">246,183</span></div>
+        <div class="tam-row" style="--w:36%;"><span class="tam-label">Of those, households earning above <b>$150K</b></span><span class="tam-val">36%</span></div>
+        <div class="tam-row" style="--w:64%;"><span class="tam-label">Of those, college-educated</span><span class="tam-val">64.3%</span></div>
+        <div class="tam-row" style="--w:52%;"><span class="tam-label">City median age, which sits inside the target band</span><span class="tam-val">47.7</span></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">And then there's what's parked around the building</h3>
+      <p class="prose" style="margin-bottom:1.25rem;color:var(--ink-muted);font-size:1rem;">Scottsdale Airpark is Arizona's second-largest business hub, and your clinic sits inside it.</p>
+      <div class="tam">
+        <div class="tam-row" style="--w:44%;"><span class="tam-label"><b>Companies</b> in the Airpark</span><span class="tam-val">3,300+</span></div>
+        <div class="tam-row" style="--w:70%;"><span class="tam-label"><b>People employed</b> by them</span><span class="tam-val">66,000+</span></div>
+        <div class="tam-row" style="--w:100%;"><span class="tam-label"><b>Daytime population</b> within 5 miles of your door, every weekday</span><span class="tam-val">313,000</span></div>
+        <div class="tam-row" style="--w:30%;"><span class="tam-label">Busiest private-jet airport in the US, minutes away</span><span class="tam-val">11th</span></div>
+      </div>
+      <div class="honest" style="margin-top:1.25rem;max-width:74ch;">
+        <span class="honest-label">What we don't know</span>
+        <p>The exact count of "aged 45–65 <em>and</em> earning $150K+" is not published anywhere. That cross-tab is paid data. Every number above is public and real. We would rather show you what is true than invent precision.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DRENCH · WHAT THIS MEANS ==================== -->
+<section class="drench" aria-labelledby="means-t">
+  <div class="wrap">
+    <span class="sec-num">So what does that decide?</span>
+    <h2 class="sec-title" id="means-t" style="margin-bottom:var(--space-block);">Five things the numbers decide for us.</h2>
+    <div data-stagger>
+      <div class="insight">
+        <p class="insight-stmt">More than <b>1 in 3</b> households here can afford you.</p>
+        <p class="insight-sub">Not a niche. A third of the doors.</p>
+      </div>
+      <div class="insight">
+        <p class="insight-stmt">They sit in <b>8</b> adjacent ZIP codes, not scattered across Phoenix.</p>
+        <p class="insight-sub">Most clinics pay to reach a whole metro hoping to find people like this. Eight ZIPs is a fraction of that. The same budget goes several times further.</p>
+      </div>
+      <div class="insight">
+        <p class="insight-stmt">The median age here is <b>47.7</b>.</p>
+        <p class="insight-sub">Your buyer is not a slice of this market. Your buyer is this market.</p>
+      </div>
+      <div class="insight">
+        <p class="insight-stmt"><b>64.3%</b> are college-educated.</p>
+        <p class="insight-sub">Nothing needs dumbing down, which happens to be how your doctors already talk.</p>
+      </div>
+      <div class="insight">
+        <p class="insight-stmt"><b>66,000</b> people work within 5 miles of your door.</p>
+        <p class="insight-sub">The same person can be reached twice. At home in the evening, and at work at lunchtime. No competitor in this market sits where you sit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 02 · COMPETITION ==================== -->
+<section class="section" aria-labelledby="comp-t">
+  <div class="wrap">
+    <span class="sec-num">02 — What they already buy</span>
+    <h2 class="sec-title" id="comp-t">Every clinic here opens with an easy first visit.</h2>
+    <p class="sec-sub">Nobody in this market asks a stranger for four figures to walk in. And reviews are how Scottsdale picks between them.</p>
+
+    <div class="block tbl">
+      <div class="tbl-head"><h4>What it costs to walk in</h4><span class="label">Google reviews as a proxy for volume</span></div>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th scope="col">Clinic</th><th scope="col">Entry point</th><th scope="col" class="t-num">Reviews</th></tr></thead>
+          <tbody>
+            <tr><td class="t-key">Restore Hyper Wellness</td><td>$300/mo membership</td><td class="t-reviews">449</td></tr>
+            <tr><td class="t-key">DexaFit</td><td>Paid premium assessment, no doctor</td><td class="t-reviews">432</td></tr>
+            <tr><td class="t-key">Prana IV</td><td>20% off first visit</td><td class="t-reviews">258</td></tr>
+            <tr><td class="t-key">Next Health</td><td>$99–199/mo</td><td class="t-reviews">86</td></tr>
+            <tr><td class="t-key">iThriveMD</td><td>Free phone consult, then $399–799/mo</td><td class="t-reviews">17</td></tr>
+            <tr class="row-signal">
+              <td class="t-key"><span class="mark" aria-hidden="true">▲</span>10X Health Scottsdale</td>
+              <td><strong>"$125 off your first visit."</strong> Running today, 3 miles away.</td>
+              <td class="t-reviews">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">Four things the research settled</h3>
+      <div class="panel">
+        <dl class="pool">
+          <div><span class="tick" aria-hidden="true">01</span><dt>Billboards are illegal here.</dt><dd>Scottsdale banned them in 1970. One grandfathered board remains in the entire city. Anyone selling you a Scottsdale billboard is selling something that does not exist.</dd></div>
+          <div><span class="tick" aria-hidden="true">02</span><dt>Nobody advertises these machines by name.</dt><dd><strong>What was searched:</strong> every ad running in America mentioning these technologies. <strong>What came back:</strong> almost nothing from clinics, and the handful of ads that do mention a machine never open with it. They open with a symptom and reveal the technology later. <strong>What it means:</strong> the machine name is the payoff, never the hook.</dd></div>
+          <div><span class="tick" aria-hidden="true">03</span><dt>Facebook and Instagram reach different buyers.</dt><dd>Facebook reaches <strong>74%</strong> of people aged 50–64. Instagram reaches <strong>62%</strong> of people aged 30–49. Both run, weighted by segment.</dd></div>
+          <div><span class="tick" aria-hidden="true">04</span><dt>Your market doubles in November.</dt><dd>85% of Scottsdale housing is year-round, so your base is here every month. Then 300,000 to 400,000 snowbirds arrive around November and stay until April. Build the engine now, and be at full speed the month it doubles.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 03 · WHO BUYS ==================== -->
+<section class="section" aria-labelledby="who-t" style="background:var(--surface);">
+  <div class="wrap">
+    <span class="sec-num">03 — Which three come first</span>
+    <h2 class="sec-title" id="who-t">The people already spending on their body.</h2>
+    <p class="sec-sub">They are not deciding whether health is worth money. They decided years ago. We are the upgrade to a stack they already own.</p>
+
+    <div class="block callout" style="max-width:78ch;">
+      <span class="mark" aria-hidden="true">▲</span>
+      <p><strong>Read this before the list.</strong> This plan does not sell Dr. Stills' hours. Those are already booked two months out, and they are the one thing in the building that cannot scale. <strong>This plan sells the equipment</strong>, the machines sitting idle right now. So the question is not "who wants Dr. Stills?" It is <strong>"who would happily pay to use this technology?"</strong> Menopause is in here, and it is the first door we would open. It is one of three, not the whole building.</p>
+    </div>
+
+    <div class="block panel">
+      <div class="panel-head"><h4>Eight buyers live in those ZIP codes. Three are the way in.</h4></div>
+      <dl class="pool">
+        <div class="chosen"><span class="tick" aria-hidden="true">✓ 1</span><dt>The Dismissed</dt><dd>Mostly women, 45–68. Something is wrong and nobody has fixed it. They have done the rounds and been told their labs are normal. <strong>22%</strong> had symptoms blamed on anxiety. They will try anything credible.</dd></div>
+        <div class="chosen"><span class="tick" aria-hidden="true">✓ 2</span><dt>The Performers</dt><dd>35–60. Golf three times a week. CrossFit at 5am. The half marathon. They are 48 and refuse to slow down. Already paying for training, physical therapy, massage, chiro.</dd></div>
+        <div class="chosen"><span class="tick" aria-hidden="true">✓ 3</span><dt>The Achievers</dt><dd>35–60. Founders and executives. They treat the body like an asset with a P&amp;L. Time-poor, not price-sensitive. Already buy concierge medicine.</dd></div>
+        <div><span class="tick" aria-hidden="true">4</span><dt>The Trackers</dt><dd>Oura, Whoop, Garmin. They know their HRV and their VO₂ max. They listen to Huberman and Attia. They already cold plunge and they are hunting the next level.</dd></div>
+        <div><span class="tick" aria-hidden="true">5</span><dt>The Preventers</dt><dd>Nothing wrong yet. They watched a parent decline and want to get ahead of it.</dd></div>
+        <div><span class="tick" aria-hidden="true">6</span><dt>The Holistic</dt><dd>Acupuncture, functional medicine, supplements. Your philosophy is already their philosophy.</dd></div>
+        <div><span class="tick" aria-hidden="true">7</span><dt>The Aesthetic</dt><dd>The med spa buyer. Used to paying to look and feel younger.</dd></div>
+        <div><span class="tick" aria-hidden="true">8</span><dt>The Recovering</dt><dd>Post-surgery, post-injury, chronic pain. In a physical therapy waiting room right now.</dd></div>
+      </dl>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">Why those three first</h3>
+      <p class="prose">A message built for everyone reaches no one, and clinic capacity is finite. It should be filled with whoever says yes fastest and comes back most. All eight were tested against four questions.</p>
+      <div class="panel" style="margin-top:1.25rem;max-width:74ch;">
+        <dl class="facts">
+          <div><dt>1 — Already spending on their body?</dt><dd>If yes, no convincing needed. They decided health was worth money years ago.</dd></div>
+          <div><dt>2 — Can they absorb the cost easily?</dt><dd>Not a family decision. A normal purchase. The ZIP map answers this.</dd></div>
+          <div><dt>3 — Does the technology genuinely fit?</dt><dd>Not a stretch, not a maybe.</dd></div>
+          <div><dt>4 — Will they come back weekly?</dt><dd><strong>Repeat visits are what fill the machines. This is the one that matters.</strong></dd></div>
+        </dl>
+      </div>
+      <p class="prose" style="margin-top:1.25rem;">The Dismissed, The Performers and The Achievers clear all four. The other five fail at least one, usually the last. <strong>They are not wrong, they are next</strong>: once these three are paying, the same engine opens the next door.</p>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">The three, in full</h3>
+      <p class="prose" style="margin-bottom:1.25rem;color:var(--ink-muted);font-size:1rem;">Each one gets a <strong>P</strong>ain, an <strong>U</strong>rgency, a <strong>L</strong>ead technology, a <strong>S</strong>tory and an <strong>E</strong>ntry. No segment is defined by age and income alone: that is how you end up advertising to everyone and reaching no one.</p>
+    </div>
+
+    <div class="segments">
+      <article class="seg">
+        <span class="seg-rank">01</span>
+        <h3>The Dismissed</h3>
+        <span class="seg-who">Mostly women · 45–68</span>
+        <dl class="pulse">
+          <div><dt>Pain</dt><dd>Energy · sleep · hormones · body composition · pelvic floor · recovery</dd></div>
+          <div><dt>Urgency</dt><dd><b>22%</b> of women in their 40s had symptoms blamed on anxiety. <b>41%</b> got conflicting advice. <b>72%</b> figured it out alone.</dd></div>
+          <div><dt>Lead technology</dt><dd>Diagnostics · PelviPower · IHHT · PEMF · Red light</dd></div>
+          <div><dt>Entry</dt><dd>The Vitality Baseline</dd></div>
+        </dl>
+        <p class="seg-story">Your body has changed. Your care should get more precise, not more generic.</p>
+        <p class="seg-where">Reach her on <b>Facebook</b> · resident newsletters · local TV</p>
+      </article>
+
+      <article class="seg">
+        <span class="seg-rank">02</span>
+        <h3>The Performers</h3>
+        <span class="seg-who">Men and women · 35–60</span>
+        <dl class="pulse">
+          <div><dt>Pain</dt><dd>Slow recovery · soreness · lost stamina · plateaus</dd></div>
+          <div><dt>Urgency</dt><dd>Already paying for training, golf, physical therapy, chiro, massage, wearables</dd></div>
+          <div><dt>Lead technology</dt><dd>IHHT · PEMF · Red light · Ammortal · Recovery diagnostics</dd></div>
+          <div><dt>Entry</dt><dd>The Recovery Baseline</dd></div>
+        </dl>
+        <p class="seg-story">You train deliberately. Recover with the same intelligence.</p>
+        <p class="seg-where">Reach them on <b>Instagram</b> · gyms · races · influencers</p>
+      </article>
+
+      <article class="seg">
+        <span class="seg-rank">03</span>
+        <h3>The Achievers</h3>
+        <span class="seg-who">Founders and executives · 35–60</span>
+        <dl class="pulse">
+          <div><dt>Pain</dt><dd>Energy · sleep · stress · travel fatigue · focus · wearable data with no plan</dd></div>
+          <div><dt>Urgency</dt><dd>Already buying premium fitness, wearables, concierge, private clubs. <b>Constraint is time, not price.</b></dd></div>
+          <div><dt>Lead technology</dt><dd>Diagnostics · IHHT · Ammortal · PEMF · Hydrogen</dd></div>
+          <div><dt>Entry</dt><dd>The Executive Baseline</dd></div>
+        </dl>
+        <p class="seg-story">Your wearable finds the signal. We investigate the system behind it.</p>
+        <p class="seg-where">Reach them on <b>Instagram</b> · Airpark · business groups · FBO lounges</p>
+      </article>
+    </div>
+
+    <div class="block honest" style="max-width:74ch;">
+      <span class="honest-label">Three doors, one business</span>
+      <p>About 75% of the visit is identical: booking, intake, arrival, baseline, guided technologies, recommendation, follow-up. Only the message, the technologies, the order and the next step change. You get three markets and one operation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DRENCH · THE FRONT DOOR ==================== -->
+<section class="drench" aria-labelledby="door-t">
+  <div class="wrap">
+    <span class="sec-num">04 — How they walk in</span>
+    <h2 class="sec-title" id="door-t">Every door needs its own way in.</h2>
+    <p class="sec-sub">Three segments, three entry points, each priced to remove friction rather than to cover an hour of the founder's time.</p>
+
+    <div style="max-width:64ch;margin-top:var(--space-block);display:grid;gap:1.5rem;">
+      <div>
+        <p class="label" style="margin-bottom:0.4rem;">The distinction that unlocks this</p>
+        <p class="insight-stmt" style="max-width:30ch;">The intake is required. <b>Ninety minutes of Dr. Stills is not.</b></p>
+        <p style="color:var(--on-teal);font-size:1.0625rem;line-height:1.6;margin-top:0.9rem;">Every visitor needs a medical intake, and that is not negotiable. But a legally required intake and a full new-patient case review at the founder's hourly rate are two different things. Streamline the first, delegate it where the law allows, and the door gets dramatically cheaper without cutting a corner.</p>
+      </div>
+      <div>
+        <p class="label" style="margin-bottom:0.4rem;">Why the price has to come down</p>
+        <p style="color:var(--on-teal);font-size:1.0625rem;line-height:1.6;">Every dollar at the entry point is friction. Its job is not margin. Its job is to get the right local onto the equipment, which is where the recurring revenue actually lives. The cheapest door that still filters for a serious buyer is the correct door.</p>
+      </div>
+      <div>
+        <p class="label" style="margin-bottom:0.4rem;">Two doors, priced differently</p>
+        <p style="color:var(--on-teal);font-size:1.0625rem;line-height:1.6;">A Performer booking a recovery baseline and a Dismissed patient beginning a medical workup do not need the same intake or the same price. One door can be light. The other carries the full clinical weight, and should.</p>
+      </div>
+      <div>
+        <p class="label" style="margin-bottom:0.4rem;">The market already buys exactly this</p>
+        <p style="color:var(--on-teal);font-size:1.0625rem;line-height:1.6;">DexaFit sells a premium assessment locally and has <b style="color:var(--on-teal-trace);font-variant-numeric:tabular-nums;">432</b> reviews for it. 10X Health is running <b style="color:var(--on-teal-trace);">$125 off a first visit</b> three miles away, today.</p>
+      </div>
+      <div class="honest">
+        <span class="honest-label">Yours to set</span>
+        <p>No number is being proposed here. The right price falls out of the delivery cost, who is legally required to deliver the intake, and weekly capacity. It will likely differ per door. Whatever it lands on, it should be the lowest number that still filters for a serious buyer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DRENCH · THE PLAN ==================== -->
+<section class="drench" aria-labelledby="plan-t">
+  <div class="wrap">
+    <span class="sec-num">05 — What happens, in order</span>
+    <h2 class="sec-title" id="plan-t">Four moves, in order.</h2>
+    <p class="sec-sub" style="margin-bottom:var(--space-block);">The order is not a preference. Each move is useless until the one before it is running.</p>
+
+    <div class="phases">
+      <div class="phase" data-n="1">
+        <span class="phase-n">1</span>
+        <h3>Be findable</h3>
+        <p class="phase-why"><b>Everything else feeds this.</b> Every move below ends with someone typing your name into Google. Do it last and the rest leaks away.</p>
+        <span class="phase-wk">Weeks 1–2</span>
+      </div>
+      <div class="phase-join" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></div>
+      <div class="phase" data-n="2">
+        <span class="phase-n">2</span>
+        <h3>Create demand</h3>
+        <p class="phase-why"><b>Now there's somewhere to send them.</b> Nobody is searching for an Ammortal Chamber, so demand has to be made before it can be caught.</p>
+        <span class="phase-wk">Weeks 2–8</span>
+      </div>
+      <div class="phase-join" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></div>
+      <div class="phase" data-n="3">
+        <span class="phase-n">3</span>
+        <h3>Get others to vouch</h3>
+        <p class="phase-why"><b>A new clinic has no trust of its own.</b> Ads open the door. A club, a coach or a TV segment is what makes a stranger walk through it.</p>
+        <span class="phase-wk">Weeks 4–12</span>
+      </div>
+      <div class="phase-join" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12 H19 M13 6 L19 12 L13 18"/></svg></div>
+      <div class="phase" data-n="4">
+        <span class="phase-n">4</span>
+        <h3>Scale what works</h3>
+        <p class="phase-why"><b>You can only scale a winner.</b> These are expensive and slow to read. Run them early and you are scaling a guess.</p>
+        <span class="phase-wk">Weeks 8+</span>
+      </div>
+    </div>
+
+    <p class="plan-close">Ten steps sit inside those four moves, in order, each one connecting to the last.</p>
+  </div>
+</section>
+
+<!-- ==================== THE STEPS ==================== -->
+<section class="section" aria-label="The ten steps in detail">
+  <div class="wrap">
+   <div class="steps-track">
+    <div class="track-rail" aria-hidden="true"><i></i></div>
+
+    <article class="step" style="padding-top:0;">
+      <span class="step-node" aria-hidden="true"><b>01</b></span>
+      <div class="step-head"><span class="step-n">01</span><h3>Fix your Google listing</h3><span class="step-job">be findable</span><span class="step-when">Weeks 1–2</span></div>
+      <p class="prose">Your Google Business Profile is what people see on Maps and on Search. One profile, both places. It is your storefront, and every step below ends with someone searching for you.</p>
+      <p class="prose">Full profile · professional photography of the space and the technology · every service listed · appointment link · directions to Suite 220 · a compliant review system from day one.</p>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>02</b></span>
+      <div class="step-head"><span class="step-n">02</span><h3>Email the list you already own</h3><span class="step-job">free revenue</span><span class="step-when">Weeks 1–2</span></div>
+      <p class="prose">Your summit and webinar list, plus years of patient records. It is the most valuable marketing asset you own and it is doing nothing locally.</p>
+      <div class="panel" style="max-width:74ch;">
+        <dl class="facts">
+          <div><dt>Filter it to Arizona</dt><dd>They already know you and already trust you. They just do not know what is now fifteen minutes away. The cheapest booking you will ever get.</dd></div>
+          <div><dt>Upload it to Facebook</dt><dd>It becomes the starting audience on day one, and Meta uses it to find thousands more people who look like them.</dd></div>
+        </dl>
+      </div>
+      <p class="prose"><strong>Cost: nothing. You already own it.</strong></p>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>03</b></span>
+      <div class="step-head"><span class="step-n">03</span><h3>Facebook &amp; Instagram</h3><span class="step-job">the engine</span><span class="step-when">Weeks 2–8</span></div>
+      <p class="lead prose">Nobody searches for an Ammortal Chamber. This is the only place we can show people something they did not know to want.</p>
+
+      <div class="block">
+        <p class="label" style="margin-bottom:1rem;">Three stages. Each one retargets the last.</p>
+        <div class="funnel">
+          <div class="fstage s1">
+            <span class="fstage-n">01</span>
+            <div><span class="fstage-name">Discover</span><span class="fstage-mind">They don't know you exist. Teach them something useful.</span></div>
+            <span class="fstage-aud">cold · 8 ZIPs</span>
+          </div>
+          <div class="fjoin"><i></i><span>everyone who watches or engages</span><i></i></div>
+          <div class="fstage s2">
+            <span class="fstage-n">02</span>
+            <div><span class="fstage-name">Believe</span><span class="fstage-mind">They're curious. Show the room, the tech, the doctors.</span></div>
+            <span class="fstage-aud">warm</span>
+          </div>
+          <div class="fjoin"><i></i><span>everyone who watches or visits the page</span><i></i></div>
+          <div class="fstage s3">
+            <span class="fstage-n">03</span>
+            <div><span class="fstage-name">Book</span><span class="fstage-mind">They want it. Remove every practical excuse.</span></div>
+            <span class="fstage-aud">hot</span>
+          </div>
+          <div class="fjoin"><i></i></div>
+          <div class="fterm">Booked</div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h4 class="subhead">Stage 1 · Discover — the ads a cold local sees first</h4>
+        <p class="prose">These are the actual ads. Each gives something genuinely useful before asking for anything, so people save it and send it to a friend. Your clinic is named once, at the end. Each opens on something they already know, and reveals your technology as the answer.</p>
+        <div class="ads" style="margin-top:1.35rem;">
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>3 tests no Scottsdale doctor is ordering</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>CRT · HRV · InBody</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Why half of Scottsdale hits a wall at 2pm</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>IHHT · Hydrogen · HRV</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Athletes train at altitude. You can do it on Scottsdale Road.</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>IHHT / MitoFit</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Your cold plunge is the least interesting thing in this Scottsdale building</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>PEMF · Ammortal · Red light</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Scottsdale is obsessed with its Oura score. It isn't telling you much.</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>HeartQuest · Deep HRV</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>The pelvic floor conversation Scottsdale isn't having</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Reveals <b>PelviPower</b></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="retarget"><span>everyone who watches these gets shown the next set</span></div>
+
+      <div class="block">
+        <h4 class="subhead">Stage 2 · Believe — what those viewers see next</h4>
+        <p class="prose">They watched. Now they need to know it is real, it is credible, and it is for them. This is where your technology and your doctors do the talking.</p>
+        <div class="ads" style="margin-top:1.35rem;">
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Walk through the strangest medical building in Scottsdale</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>They've "been" now, so going is a repeat, not a risk</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>What actually happens on your first visit</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption><b>Fear of the unknown stops more people than price</b></figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Dr. Ben: what altitude actually does to a cell</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>One technology per film, never a tour</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>25 years, and why I built this in Scottsdale</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>People buy the guide before the plan</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Her first time in the Ammortal Chamber</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Her reaction gives permission</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Why this isn't another Scottsdale recovery studio</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Justifies the premium before it's quoted</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="retarget"><span>everyone who watches these, or hits the page, gets shown the last set</span></div>
+
+      <div class="block">
+        <h4 class="subhead">Stage 3 · Book — the ads that close</h4>
+        <p class="prose">What stops them now is practical, not emotional. Every unanswered question is a reason to put it off.</p>
+        <div class="ads" style="margin-top:1.35rem;">
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>What's included, how long it takes, what it costs</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>The plainest asset here will beat the cleverest</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Parking, Suite 220, the elevator, 90 minutes</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Each tiny unknown is a real exit</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>Dr. Sharon: come see it</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Turns respect into motion</figcaption>
+          </figure>
+          <figure class="ig">
+            <div class="ig-top"><span class="ig-av"></span><span class="ig-handle">lastingwellness</span><span class="ig-spon">Sponsored</span></div>
+            <div class="ig-media"><p>One visit here, against $300 every month elsewhere</p></div>
+            <div class="ig-acts" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.5-7 9-7 9z"/></svg><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><svg class="sp" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <figcaption>Anchoring. Price becomes obviously-good.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="honest" style="margin-top:1.5rem;max-width:74ch;">
+        <span class="honest-label">Why the creative is the whole job now</span>
+        <p><strong>Facebook changed.</strong> You used to win by picking the perfect audience. That control is mostly gone: the system finds the buyer, and it decides who to show your ad to based on the creative itself. So the ad <em>is</em> the strategy. And it rewards volume: it wants 10 to 20+ versions running, not one.</p>
+        <p style="margin-top:0.7rem;"><strong>Most agencies buy the ads and then ask you to supply the videos.</strong> That is the part that decides whether any of this works.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>04</b></span>
+      <div class="step-head"><span class="step-n">04</span><h3>Google Search</h3><span class="step-job">catch the ones already looking</span><span class="step-when">Week 3</span></div>
+      <p class="prose">Four keyword groups, each landing on the Baseline page that matches.</p>
+      <dl class="kw">
+        <div><dt>Category</dt><dd>longevity clinic Scottsdale · biological medicine Scottsdale · executive health Scottsdale</dd></div>
+        <div><dt>The Dismissed</dt><dd>hormone doctor Scottsdale · pelvic floor treatment Scottsdale</dd></div>
+        <div><dt>The Performers</dt><dd>sports recovery Scottsdale · athlete recovery Scottsdale</dd></div>
+        <div><dt>Technology</dt><dd style="color:var(--teal-ink);">EBOO Scottsdale · IHHT Scottsdale · PelviPower Scottsdale · Ammortal Chamber Scottsdale</dd></div>
+      </dl>
+      <p class="prose"><strong>The technology terms are nearly uncontested.</strong> Anyone typing "EBOO Scottsdale" is already sold and just needs to find you. Cheapest patient in the plan.</p>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>05</b></span>
+      <div class="step-head"><span class="step-n">05</span><h3>Speak at clubs, gyms and companies</h3><span class="step-job">borrow their trust</span><span class="step-when">Weeks 4–12</span></div>
+      <p class="prose">One repeatable session, <strong>The Lasting Wellness Briefing</strong>: 30 to 45 minutes, then an invitation to visit. Talk, demonstrate, answer questions, invite, follow up, book.</p>
+      <div class="panel">
+        <div class="panel-head"><h4>Where we'd start</h4></div>
+        <dl class="facts">
+          <div><dt>Desert Mountain Club</dt><dd>Hosted a club wellness summit in 2026, runs a VIP speaker series, holds a Blue Zone certificate. <strong>Already open to this.</strong> Backup: Desert Highlands.</dd></div>
+          <div><dt>HiPower House · Onyx Boxing</dt><dd>Premium gyms with <strong>no in-house recovery.</strong> We complete them, we don't compete.</dd></div>
+          <div><dt>Scottsdale Chamber Airpark Forum</dt><dd>A direct line to your 66,000 neighbours.</dd></div>
+          <div><dt>HonorHealth Pima Center</dt><dd>AZ Sports Medicine, 8435 N Pima Center Pkwy. <strong>85258. Your own ZIP.</strong></dd></div>
+        </dl>
+      </div>
+      <div class="callout" style="max-width:74ch;">
+        <span class="mark" aria-hidden="true">▲</span>
+        <p>Troon, Village Health Clubs and Camelback CrossFit built their own cold plunges and saunas. With them: education, never recovery.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>06</b></span>
+      <div class="step-head"><span class="step-n">06</span><h3>Get on local TV and in local magazines</h3><span class="step-job">authority</span><span class="step-when">Weeks 4–12</span></div>
+      <p class="prose">Twenty-five years and national standing, and no local presence. That is free distribution sitting unused.</p>
+      <div class="tbl">
+        <div class="tbl-head"><h4>Who to pitch</h4><span class="label">Named contacts</span></div>
+        <div class="tbl-scroll">
+          <table>
+            <thead><tr><th scope="col">Outlet</th><th scope="col">Contact</th></tr></thead>
+            <tbody>
+              <tr><td class="t-key">Arizona Midday · 12News</td><td>Rachel Cole, host · Jennifer Benitez, EP</td></tr>
+              <tr><td class="t-key">Your Life Arizona</td><td>Gina Maravilla, host</td></tr>
+              <tr><td class="t-key">PHOENIX magazine</td><td>Jason Keil, health · 385,000 readers · Top Doctors</td></tr>
+              <tr><td class="t-key">Scottsdale Progress</td><td>Christina McKelvy, covers wellness</td></tr>
+              <tr><td class="t-key">Arizona Foothills</td><td>Christina Silvestri, editor-in-chief</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="prose"><strong>Pitch a story, not a business:</strong> the technologies changing recovery in Scottsdale, what wearables can't tell you, a demonstration of something rare. On radio, skip the commercials and take the interviews.</p>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>07</b></span>
+      <div class="step-head"><span class="step-n">07</span><h3>Show up where they train and compete</h3><span class="step-job">the recovery lounge</span><span class="step-when">Week 6+</span></div>
+      <p class="prose">The Performers gather in physical places every weekend. Don't hand out flyers. Bring the technology.</p>
+      <div class="honest" style="max-width:74ch;">
+        <span class="honest-label">The play: The Lasting Wellness Recovery Lounge</span>
+        <p>A branded tent at a race, tournament or competition. Real equipment: PEMF, red light, compression, HRV readings. Not a booth. An actual experience, free, right when their body hurts most. Everyone who sits down gets scanned in for the Baseline.</p>
+        <p style="margin-top:0.7rem;"><strong>This is your destination model, portable.</strong> It does the one thing a flyer never can: let someone feel it before they buy it.</p>
+      </div>
+      <p class="prose"><strong>Where:</strong> golf tournaments and club events (Arizona golf is a $4.6B industry here) · CrossFit competitions · half marathons · triathlons · cycling · pickleball · corporate wellness days in the Airpark.</p>
+      <div class="honest" style="max-width:74ch;">
+        <span class="honest-label">What we don't know</span>
+        <p>The Waste Management Phoenix Open at TPC Scottsdale is the largest event in the market, having raised $161M+ for local causes. Sponsorship tiers and the local race calendar need pricing before committing.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>08</b></span>
+      <div class="step-head"><span class="step-n">08</span><h3>YouTube</h3><span class="step-job">extend what wins</span><span class="step-when">Week 8+</span></div>
+      <p class="prose">The same films, geo-targeted. 85% of ages 50–64 are on YouTube. Formats: 6-second technology reveals, 15 and 30 second cuts, 1 to 3 minute doctor explainers, walkthroughs. <strong>Only ever scale a message the ads already proved.</strong></p>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>09</b></span>
+      <div class="step-head"><span class="step-n">09</span><h3>Streaming TV, mail and signage</h3><span class="step-job">stature, one test at a time</span><span class="step-when">Week 10+</span></div>
+      <div class="panel">
+        <dl class="facts">
+          <div><dt>Streaming TV</dt><dd>Vibe (no minimum, from $50/day, $15–30 CPM) · Disney/Hulu ($500 minimum) · Amazon (no minimum)</dd></div>
+          <div><dt>Resident newsletters</dt><dd><strong>Nobody in your category is using these.</strong> DC Ranch's Ranch News (2,800 homes) · Scottsdale Ranch (weekly resident email) · Scottsdale Airpark News (25,000 readers, 3,300+ businesses)</dd></div>
+          <div><dt>Airport &amp; private aviation</dt><dd>Scottsdale Airport and the FBO lounges: Signature, Atlantic, Jet Aviation. 11th-busiest private-jet airport in the country, minutes away. Skip Sky Harbor, too broad.</dd></div>
+          <div><dt>Retail</dt><dd>Scottsdale Fashion Square · Kierland Commons · Scottsdale Quarter</dd></div>
+          <div><dt>Direct mail</dt><dd><b>$0.26</b> per home, targeted precisely to the eight ZIPs</dd></div>
+        </dl>
+      </div>
+      <p class="prose">Every physical placement carries one striking image, minimal copy, a memorable URL and a trackable QR code.</p>
+      <div class="honest" style="max-width:74ch;">
+        <span class="honest-label">What we don't know</span>
+        <p>Airport and FBO inventory and pricing are not published. Both need confirming before any buy.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <span class="step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4 V19 M6 13 L12 19 L18 13"/></svg></span>
+      <span class="step-node" aria-hidden="true"><b>10</b></span>
+      <div class="step-head"><span class="step-n">10</span><h3>Local influencers</h3><span class="step-job">trusted local reach</span><span class="step-when">Week 12+</span></div>
+      <p class="prose">Invite, experience, document, educate, amplify. Never a paid generic post. Then license the strongest content for paid ads.</p>
+      <div class="tbl">
+        <div class="tbl-head"><h4>The shortlist</h4></div>
+        <div class="tbl-scroll">
+          <table>
+            <thead><tr><th scope="col">Creator</th><th scope="col">Reach</th></tr></thead>
+            <tbody>
+              <tr class="row-hi"><td class="t-key">Jeremy Scott</td><td><b class="num">363K</b> · Scottsdale gym owner · podcast on training, recovery, longevity. <strong>Best fit in the market.</strong></td></tr>
+              <tr><td class="t-key">Julie Werner Xander</td><td><b class="num">250K+</b> · @lifestylejules · affluent Scottsdale lifestyle</td></tr>
+              <tr><td class="t-key">Dr. Sabrina Solt, NMD</td><td><b class="num">26K</b> · local regenerative-medicine practitioner</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </article>
+
+   </div>
+  </div>
+</section>
+
+<!-- ==================== THE LAUNCH ==================== -->
+<section class="section" aria-labelledby="launch-t">
+  <div class="wrap">
+    <span class="sec-num">06 &mdash; The fastest way to get known</span>
+    <h2 class="sec-title" id="launch-t">One night can do the work of three months.</h2>
+    <p class="sec-sub">An opening event is the fastest way to go from unknown to known in a market this concentrated. But not for the reason most people expect.</p>
+
+    <div class="block honest" style="max-width:74ch;">
+      <span class="honest-label">The reframe</span>
+      <p><strong>The party is not the point. The invitation is.</strong> For six weeks beforehand, a date gives a reason to call every club, gym, journalist and name on the list. Without one, &ldquo;come see our clinic&rdquo; is easy to ignore. With one, it is an invitation.</p>
+    </div>
+
+    <div class="block launch-arc">
+      <article class="arc">
+        <span class="arc-when">Six weeks before</span>
+        <h4>The reason to call</h4>
+        <p class="arc-claim">Most of the value is created <b>before anyone arrives.</b></p>
+        <ul>
+          <li>Every partner call now has a purpose</li>
+          <li>Press gets a hook. &ldquo;We exist&rdquo; is not a story</li>
+          <li>The email list gets an invitation, not an ad</li>
+        </ul>
+      </article>
+      <article class="arc peak">
+        <span class="arc-when">The night</span>
+        <h4>Hands on the machines</h4>
+        <p class="arc-claim">Not speeches. <b>Let them feel it.</b></p>
+        <ul>
+          <li>Every flagship technology live and staffed</li>
+          <li>A booking desk, and a reason to commit tonight</li>
+          <li>Filmed properly. A year of advertising in one evening</li>
+        </ul>
+      </article>
+      <article class="arc">
+        <span class="arc-when">Seventy-two hours after</span>
+        <h4>Where it is won</h4>
+        <p class="arc-claim">The window closes <b>faster than expected.</b></p>
+        <ul>
+          <li>Everyone contacted within three days</li>
+          <li>Reviews requested at peak goodwill</li>
+          <li>Footage cut and into the ad account</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="block">
+      <h3 class="subhead">Five decisions that separate a good night from a useless one</h3>
+      <dl class="rules">
+        <div class="rule"><span class="rule-n">1</span>
+          <dt>Cap it, and say it is capped</dt>
+          <dd>For a serious buyer, a room that was hard to get into signals value. Four hundred walk-ins signals a free event.</dd>
+        </div>
+        <div class="rule"><span class="rule-n">2</span>
+          <dt>Co-host, do not host alone</dt>
+          <dd>A club or premium gym invites their own members on your behalf, and lends credibility not yet earned locally.</dd>
+        </div>
+        <div class="rule"><span class="rule-n">3</span>
+          <dt>Every patient brings one guest</dt>
+          <dd>Pre-vetted by someone who already pays you. Costs nothing, outperforms every paid channel in the building.</dd>
+        </div>
+        <div class="rule"><span class="rule-n">4</span>
+          <dt>Book on the night</dt>
+          <dd><strong>The most common failure.</strong> Conversion collapses the moment someone walks out. A staffed desk, not a Tuesday email.</dd>
+        </div>
+        <div class="rule"><span class="rule-n">5</span>
+          <dt>Hold it in season</dt>
+          <dd>November to April the local market is at its largest. The same night in July reaches a fraction of the same people.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="block honest" style="max-width:74ch;">
+      <span class="honest-label">When</span>
+      <p>Around <strong>weeks 8 to 12</strong>, once the listing is fixed, the offer is bookable, ads are running and partners are warm. Held earlier, it spends its one moment of attention on a clinic that cannot yet convert it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 06 · WHERE WE HELP ==================== -->
+<section class="section" aria-labelledby="help-t" style="background:var(--surface);">
+  <div class="wrap">
+    <span class="sec-num">07 — Where we come in</span>
+    <h2 class="sec-title" id="help-t">We make the part that decides whether it works.</h2>
+    <p class="sec-sub">Facebook wants 10 to 20+ versions of an ad running, not one. Most agencies buy the media and ask you to supply the videos.</p>
+
+    <div class="block panel">
+      <div class="panel-head"><h4>The creative engine, in-house, at volume</h4></div>
+      <dl class="facts">
+        <div><dt>Cinematic video</dt><dd>The clinic reveal · technology films · walkthroughs · the first-visit film</dd></div>
+        <div><dt>Founder films</dt><dd>Dr. Sharon and Dr. Ben on camera, scripted for them, word for word</dd></div>
+        <div><dt>Statics &amp; posters</dt><dd>Offer cards · technology reveals · review cards · comparison cards · retargeting</dd></div>
+        <div><dt>Native / UGC-style</dt><dd>First-time reactions, phone-shot, real. The trust layer.</dd></div>
+        <div><dt>AI-generated visuals</dt><dd>What happens inside the body: cells, oxygen, mechanism. The things a camera can't film.</dd></div>
+        <div><dt>Cutdowns</dt><dd>Every film re-cut for YouTube, Vibe and Hulu: 6-second, 15, 30, long-form</dd></div>
+      </dl>
+    </div>
+    <p class="lead" style="margin-top:1.5rem;max-width:64ch;"><strong>One production creates the entire library.</strong> Everything above comes out of the same shoot, then multiplies into the volume the platform rewards.</p>
+
+    <div class="block panel">
+      <div class="panel-head"><h4>And the rest of it</h4></div>
+      <dl class="facts">
+        <div><dt>Facebook &amp; Instagram, end to end</dt><dd>Strategy · account build · audiences · campaigns · daily management · testing · weekly reporting</dd></div>
+        <div><dt>YouTube &amp; Streaming TV</dt><dd>Campaign build and management across YouTube, Vibe, Hulu and Amazon. Geo-targeted to the eight ZIPs, running the films the ads already proved.</dd></div>
+        <div><dt>Email</dt><dd>The Arizona campaign to your existing list. The free revenue.</dd></div>
+        <div><dt>The launch</dt><dd>Invitation and campaign design · the press angle and pitch · partner co-host outreach · on-the-night capture, filmed as a production · the 72-hour follow-up sequence</dd></div>
+        <div><dt>Landing pages</dt><dd>One page per Baseline, built to book. Not another website visit.</dd></div>
+        <div><dt>Print &amp; physical</dt><dd>Direct mail · resident-newsletter ads · screens · event lounge branding · QR-tracked pages</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 07 · MEASUREMENT ==================== -->
+<section class="section" aria-labelledby="meas-t">
+  <div class="wrap">
+    <span class="sec-num">08 — How you'll know it worked</span>
+    <h2 class="sec-title" id="meas-t">We report money, not impressions.</h2>
+
+    <div class="block metrics">
+      <span class="metric">Cost per booked Baseline</span>
+      <span class="metric">Show rate</span>
+      <span class="metric">Baseline → package conversion</span>
+      <span class="metric">Revenue by segment</span>
+      <span class="metric key">Revenue per machine</span>
+      <span class="metric">Review growth</span>
+    </div>
+
+    <div class="block honest" style="max-width:74ch;">
+      <span class="honest-label">What we don't know</span>
+      <p>Others will quote you a guaranteed cost per patient. <strong>No credible benchmark exists for a business like yours.</strong> We looked. We would establish your real number within 60 days and report it honestly.</p>
+      <p style="margin-top:0.7rem;color:var(--ink-muted);">For reference only, the industry-wide average cost per lead in health and fitness is <b class="num">$52.98</b>. A reference, not a promise.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DRENCH · CLOSE ==================== -->
+<section class="drench" aria-labelledby="close-t">
+  <div class="wrap">
+    <h2 class="close-stmt" id="close-t">Every dollar Scottsdale spends on recovery today buys something they could get at three other addresses.</h2>
+    <p class="close-stmt">You own what they can't get anywhere else, fifteen minutes from their house. They just don't know yet.</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+
+  // 1. Insight stagger. Pre-state armed by JS; removing it restores the finished
+  //    state through the cascade, so a stalled compositor never strands copy.
+  var stag = document.querySelectorAll('[data-stagger]');
+  stag.forEach(function(el){ el.classList.add('pre'); });
+  var unpre = function(el){ el.classList.remove('pre'); };
+  var io1 = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ unpre(e.target); io1.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -12% 0px', threshold:0.06 });
+  stag.forEach(function(el){ io1.observe(el); });
+  setTimeout(function(){ stag.forEach(unpre); }, 2500);
+
+  // 2. Step nodes + arrows light as each step is reached. Ghost is the default
+  //    and is fully legible, so this is enhancement only.
+  var lit = document.querySelectorAll('.step, .phase-join');
+  var io2 = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('lit'); io2.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -25% 0px', threshold:0.01 });
+  lit.forEach(function(el){ io2.observe(el); });
+  setTimeout(function(){ lit.forEach(function(el){ el.classList.add('lit'); }); }, 6000);
+})();
+</script>
+</body>
+</html>
